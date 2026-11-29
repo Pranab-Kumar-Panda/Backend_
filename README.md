@@ -47,7 +47,7 @@ backend/
 1. Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Pranab-Kumar-Panda/Backend_.git
 ```
 
 2. Go to the project directory:
