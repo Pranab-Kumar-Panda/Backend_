@@ -1,0 +1,22 @@
+{
+  "name": "first-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server",
+    "dev": "nodemon server.js"
+  },
+  "author": "Pranab",
+  "license": "ISC",
+  "description": "",
+  "start": "npm app",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.2.1",
+    "mongoose": "^9.13.1",
+    "prettier": "^3.10.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
