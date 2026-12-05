@@ -8,7 +8,7 @@ const {
     updateUser,
     replaceUser,
     deleteUser
-} = require("../../controllers/usercontroller");
+} = require("../controllers/usercontroller");
 
 router.get("/", getUsers);
 router.get("/:id", getUser);
